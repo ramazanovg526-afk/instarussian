@@ -1,0 +1,32 @@
+{
+  "functions": {
+    "api/*.php": {
+      "runtime": "vercel-php@0.7.2"
+    },
+    "api/admin/*.php": {
+      "runtime": "vercel-php@0.7.2"
+    }
+  },
+  "rewrites": [
+    { "source": "/assets/(.*)",       "destination": "/assets/$1" },
+    { "source": "/login.php",         "destination": "/api/login.php" },
+    { "source": "/register.php",      "destination": "/api/register.php" },
+    { "source": "/logout.php",        "destination": "/api/logout.php" },
+    { "source": "/profile.php",       "destination": "/api/profile.php" },
+    { "source": "/chat.php",          "destination": "/api/chat.php" },
+    { "source": "/messages.php",      "destination": "/api/messages.php" },
+    { "source": "/search.php",        "destination": "/api/search.php" },
+    { "source": "/follow.php",        "destination": "/api/follow.php" },
+    { "source": "/like.php",          "destination": "/api/like.php" },
+    { "source": "/comment.php",       "destination": "/api/comment.php" },
+    { "source": "/vote.php",          "destination": "/api/vote.php" },
+    { "source": "/delete_post.php",   "destination": "/api/delete_post.php" },
+    { "source": "/pin_post.php",      "destination": "/api/pin_post.php" },
+    { "source": "/setup.php",         "destination": "/api/setup.php" },
+    { "source": "/admin/index.php",   "destination": "/api/admin/index.php" },
+    { "source": "/admin/verify.php",  "destination": "/api/admin/verify.php" },
+    { "source": "/admin/del_user.php","destination": "/api/admin/del_user.php" },
+    { "source": "/index.php",         "destination": "/api/index.php" },
+    { "source": "/",                  "destination": "/api/index.php" }
+  ]
+}
